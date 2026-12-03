@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-02T09:55:36.316Z",
+  "updatedAt": "2026-12-03T14:17:24.757Z",
   "source": "https://ytjobs.co/talent/profile/437788",
   "stats": {
-    "views": 21158660,
-    "videos": 57,
-    "likes": 498090,
-    "comments": 14060,
-    "clients": 7,
-    "clientSubscribers": 4477750
+    "views": 21159347,
+    "videos": 58,
+    "likes": 498140,
+    "comments": 14110,
+    "clients": 8,
+    "clientSubscribers": 4631750
   },
   "clients": [
     {
       "id": "4811",
       "name": "Ale Wang",
-      "avatar": "https://storage.ytjobs.co/channel_thumbnails/PdMAqEXkO3QVrjV2e1ZK3dx9ujLyNZ8Ptj9MAMaY.jpg",
-      "subscribers": 3650000,
+      "avatar": "https://storage.ytjobs.co/channel_thumbnails/Zsywydv1OFzQtxt2kBR0chPlm2oZUktI2DVF2xIn.jpg",
+      "subscribers": 3680000,
       "link": "https://youtube.com/@alewang",
       "verified": true
     },
@@ -31,6 +31,14 @@
       "name": "AleWangBlox",
       "avatar": "https://storage.ytjobs.co/channel_thumbnails/3cF1Gfol530AnCIaI3aTlOdXaBjPH4hPfnakBu8n.jpg",
       "subscribers": 206000,
+      "link": null,
+      "verified": false
+    },
+    {
+      "id": "546940",
+      "name": "Rayconn",
+      "avatar": "https://storage.ytjobs.co/channel_thumbnails/KrtUnj6qXEdaoEQ13v03EelYoC52iVYeC8ZuTPu1.jpg",
+      "subscribers": 124000,
       "link": null,
       "verified": false
     },
